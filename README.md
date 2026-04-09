@@ -1,4 +1,15 @@
-# Team chartreuse
+# Chartreuse
+
+## Chartreuse is a full-stack web application designed for buying and selling corpse flowers (Amorphophallus titanum), a rare and unique plant known for its distinctive appearance and strong odor. The platform provides a seamless marketplace where users can explore listings, make purchases, and manage transactions efficiently.
+
+###Key Features
+1. Marketplace Platform: Users can browse, buy, and sell corpse flowers through an intuitive interface
+2. Search & Filter: Easily find listings based on availability, price, or other attributes
+3. User Authentication: Secure login and role-based access for buyers, sellers, and administrators
+4. Admin Controls: Manage inventory, monitor users, and oversee platform activities
+5. Reviews & Ratings: Users can leave feedback to build trust within the marketplace
+6. Order Management: Track purchases, order history, and transaction details
+
 
 ## Team Members
 
